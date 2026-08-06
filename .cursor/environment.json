@@ -1,0 +1,4 @@
+{
+  "name": "clipforge-ffmpeg-source",
+  "install": "bash scripts/install-build-deps.sh && bash scripts/build-ffmpeg.sh"
+}
