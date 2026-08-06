@@ -1,0 +1,9 @@
+{
+  "name": "clipforge-ffmpeg-source",
+  "build": {
+    "dockerfile": "Dockerfile",
+    "context": ".."
+  },
+  "user": "ubuntu",
+  "install": "bash scripts/build-ffmpeg.sh"
+}

@@ -1,0 +1,6 @@
+# FFmpeg build scratch and install output produced by scripts/build-ffmpeg.sh
+/build/
+/dist/
+
+# Netlify
+.netlify
